@@ -39,6 +39,8 @@ https://github.com/barionleg/Mathematica/blob/master/Gravity/PIRSA.1710067.Emerg
 
 det är gjörd speciellt av principet SAdღegrძelo och inte många minns att i Bukvica redan finns gergiska i ი, men de vet ej, därför i stället av unicode de brukar bild för "nedöppet o" ... ი är speciellt i fysik för att elektroner fortsätter att höppa över gapp, efter strömett stoppas rinna måt  elektromagnet anpassad ი ... 
 
+Простая Постоянная Планка тОЖЕ 🎉 Пизмениться Относительно к важным рассчётам ...
+
 Just SAAMI Flaggan (förtsättningen kommer strax 🔜)
 
 Li.ße
