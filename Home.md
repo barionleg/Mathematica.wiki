@@ -29,7 +29,7 @@ https://github.com/barionleg/Mathematica/blob/master/Gravity/PIRSA.1710067.Emerg
 
 где <img width="41" height="19" alt="image" src="https://github.com/user-attachments/assets/e480cb78-dad2-47a5-b5e6-75ce5a2f88b6" /> — [тензор ЛевиЧ_и.в.iт_bI 🐝 ](https://ru.wikipedia.org/wiki/Тензор_Леви-Чивиты) [Тождества](https://www.napishem.ru/spravochnik/matematika/vyrazheniya/tozhdestva-opredelenie-oboznachenie-primery.html) 
 
-<img width="250" height="125" alt="image" src="https://github.com/user-attachments/assets/33a2e738-9500-4de4-a002-19d5eb156dd6" />
+[<img width="250" height="125" alt="image" src="https://github.com/user-attachments/assets/33a2e738-9500-4de4-a002-19d5eb156dd6" />](https://ru.wikipedia.org/wiki/Символ_Леви-Чивиты)
 
 
 <img width="872" height="588" alt="image" src="https://github.com/user-attachments/assets/a0dc6cb7-1568-437d-a857-8249ff846e8b" />
