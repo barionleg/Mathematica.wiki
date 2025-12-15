@@ -54,7 +54,7 @@ In some sense, the Dirac gamma matrices can be identified with mutually orthogon
 ⚠ OBS! Tensor could be ortogonal 
 
 [Ортогона́льность](https://ru.wikipedia.org/wiki/Ортогональность) (от греч. ὀρθογώνιος — прямоугольный) — свойство, обобщающее понятие перпендикулярности на произвольные линейные пространства с введённым [скалярным произведением:](https://ru.wikipedia.org/wiki/Скалярное_произведение) 
-если [скляр см. ჼАРДОСС СКЛЯРОСS](https://ru.wikipedia.org/wiki/Скаляр)[но](https://en.wikipedia.org/wiki/H2O)[е](https://en.wikipedia.org/wiki/E_(mathematical_constant)) произведение двух элементов пространства равно нулю, то они называются ортогональными друг другу. Термин впервые использовался у Евклида.
+если [скляр](https://ru.wikipedia.org/wiki/Скаляр)[но](https://en.wikipedia.org/wiki/H2O)[е](https://en.wikipedia.org/wiki/E_(mathematical_constant))  [см. ჼАРДОСС СКЛЯРОСS](https://ru.wikipedia.org/wiki/Варда_Склир) произведение двух элементов пространства равно нулю, то они называются ортогональными друг другу. Термин впервые использовался у Евклида.
 
 
 
