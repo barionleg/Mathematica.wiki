@@ -27,7 +27,7 @@ https://github.com/barionleg/Mathematica/blob/master/Gravity/PIRSA.1710067.Emerg
 
 [Матрицы_Д'ирак₾аㅎ](https://ru.wikipedia.org/wiki/Матрицы_Дирака)
 
-где {\displaystyle \varepsilon _{\mu \nu \alpha \beta }}{\displaystyle \varepsilon _{\mu \nu \alpha \beta }} — [тензор Леви-Чивиты](https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BD%D0%B7%D0%BE%D1%80_%D0%9B%D0%B5%D0%B2%D0%B8-%D0%A7%D0%B8%D0%B2%D0%B8%D1%82%D1%8B) Тождества 
+где <img width="41" height="19" alt="image" src="https://github.com/user-attachments/assets/e480cb78-dad2-47a5-b5e6-75ce5a2f88b6" /> — [тензор ЛевиЧ_и.в.iт_bI 🐝 ](https://ru.wikipedia.org/wiki/Тензор_Леви-Чивиты) [Тождества](https://www.napishem.ru/spravochnik/matematika/vyrazheniya/tozhdestva-opredelenie-oboznachenie-primery.html) 
 
 <img width="872" height="588" alt="image" src="https://github.com/user-attachments/assets/a0dc6cb7-1568-437d-a857-8249ff846e8b" />
 
