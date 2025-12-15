@@ -34,7 +34,7 @@ https://github.com/barionleg/Mathematica/blob/master/Gravity/PIRSA.1710067.Emerg
 [Canonical commutation relation](https://en.wikipedia.org/wiki/Canonical_commutation_relation)
 
 [Уравнение Д'ираскЛа.g.  гДЭ Д а Д⚛В нокЛЭАР Nucl[ÆR]()
-    Уравнение Шредингера ⚠ OBS! учтите пиправки в cквантОвАЯ ПостОЯннАЯ ♾ РЛАнк с учётОм qpi hАРмонисЛиск Пи илижек µP. (.ru)  иР☰3.142857142857143 ](http://nuclphys.sinp.msu.ru/antimatter/ant02.htm)
+    Уравнение Шредингера ⚠ OBS! учтите пиправки в cквантОвАЯ [ħ](https://github.com/barionleg/3.142857142857143/wiki/ħ) ПостОЯннАЯ ♾ [РЛАнк](https://ka.wikipedia.org/wiki/პლანკის_მუდმივა) с учётОм [qpi](https://github.com/barionleg/3.142857142857143/wiki) [hАРмонисЛиск Пи](https://github.com/barionleg/3.142857142857143/wiki) илижек µP. (.ru)  [иР☰3.142857142857143](https://barionleg.github.io/3.142857142857143/) ](http://nuclphys.sinp.msu.ru/antimatter/ant02.htm)
 
 [commutator-of-d'ira'c-gamma-matrices](https://physics.stackexchange.com/questions/144485/commutator-of-dirac-gamma-matrices)
 
@@ -56,7 +56,14 @@ In some sense, the Dirac gamma matrices can be identified with mutually orthogon
 [Ортогона́льность](https://ru.wikipedia.org/wiki/Ортогональность) (от греч. ὀρθογώνιος — прямоугольный) — свойство, обобщающее понятие перпендикулярности на произвольные линейные пространства с введённым [скалярным произведением:](https://ru.wikipedia.org/wiki/Скалярное_произведение) 
 если [скляр см. ჼАРДОСС СКЛЯРОСS](https://ru.wikipedia.org/wiki/Скаляр)[но](https://en.wikipedia.org/wiki/H2O)[е](https://en.wikipedia.org/wiki/E_(mathematical_constant)) произведение двух элементов пространства равно нулю, то они называются ортогональными друг другу. Термин впервые использовался у Евклида.
 
-<img width="2560" height="837" alt="image" src="https://github.com/user-attachments/assets/248de3c0-922b-4ed1-a967-e492950c85db" />
+
+
+€
+
+
+[Вещественное_число ](https://ru.wikipedia.org/wiki/Вещественное_число)
+
+<img width="360" height="137" alt="image" src="https://github.com/user-attachments/assets/248de3c0-922b-4ed1-a967-e492950c85db" />
 
 Числовая прямая, показано положение на ней чисел √2, e, и π
 
@@ -84,7 +91,7 @@ det är gjörd speciellt av principet SAdღegrძelo och inte många minns att 
 
 Just SAAMI Flaggan (förtsättningen kommer strax 🔜)
 
-Li.ße
+Li.ßÆℝ
   
 
 
