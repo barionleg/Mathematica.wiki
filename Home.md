@@ -25,7 +25,7 @@ https://github.com/barionleg/Mathematica/blob/master/Gravity/PIRSA.1710067.Emerg
 
 [commutator-of-d'ira'c-gamma-matrices](https://physics.stackexchang)
 
-[Матрицы_Д'ирак₾аㅎ](https://ru.wikipedia.org/wiki/Матрицы_Дирака)
+[mатрицы_Д'ирак'₾Åㅎ](https://ru.wikipedia.org/wiki/Матрицы_Дирака)
 
 где <img width="41" height="19" alt="image" src="https://github.com/user-attachments/assets/e480cb78-dad2-47a5-b5e6-75ce5a2f88b6" /> — [тензор ЛевиЧ_и.в.iт_bI 🐝 ](https://ru.wikipedia.org/wiki/Тензор_Леви-Чивиты) [Тождества](https://www.napishem.ru/spravochnik/matematika/vyrazheniya/tozhdestva-opredelenie-oboznachenie-primery.html) 
 
