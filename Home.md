@@ -31,6 +31,17 @@ https://github.com/barionleg/Mathematica/blob/master/Gravity/PIRSA.1710067.Emerg
 
 <img width="872" height="588" alt="image" src="https://github.com/user-attachments/assets/a0dc6cb7-1568-437d-a857-8249ff846e8b" />
 
+⚠ OBS! Tensor could be ortogonal 
 
+[Ортогона́льность](https://ru.wikipedia.org/wiki/Ортогональность) (от греч. ὀρθογώνιος — прямоугольный) — свойство, обобщающее понятие перпендикулярности на произвольные линейные пространства с введённым скалярным произведением: если скалярное произведение двух элементов пространства равно нулю, то они называются ортогональными друг другу. Термин впервые использовался у Евклида.
+
+⚠ ObS [ħ](https://github.com/barionleg/3.142857142857143/wiki/%C4%A7) Quant Plank Constance är omräknad sedan qpi ☰ invigdes (  se 🔼 uPp [Знак тождества ☰](https://www.napishem.ru/spravochnik/matematika/vyrazheniya/tozhdestva-opredelenie-oboznachenie-primery.html#:~:text=%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%20%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C%20%D1%82%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D0%BC.-,%D0%97%D0%BD%D0%B0%D0%BA%20%D1%82%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B0,-%D0%92%20%D0%BC%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B5%20%D1%80%D0%B0%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE) används i stsället av "=" för Kvant equality (ÄgalitEE), då skriver vi qpi_☰_3.142857142857143 ⚠ ObS inom Harmoniclick Pi 元 Punkt är användt p.g.a. respect till K.P. Victoria B. und dass möchte ich selbst erzellen till henne innan jag Åker till andra Planeter då Plantagen är redan Planterad och just därför de hetter ej Biljard 🎱 🎈 ball_ong ... Juste: man ska vara närkännd till mitt TAMAdA вµзn'stitutet vilket jag planerar att grunda i Mocikalisches altstadt MOCKBA_P., då kommer i BÅRdÅvwi_KREM_LЁВЫ_HuSET gästa tillsvidare besök, men jag bryr mer om d'wÅRdginal Physic Chemie enad dialektad folk, vilka blev skikad ditt med tåäg 🚂 escheloner  ... och just Ångströmm i west låter Ång_strömm vettenskappet och inom iKRILICA (Кириллица) ömrödet Åndströmm, då da g=d ... 
+
+det är gjörd speciellt av principet SAdღegrძelo och inte många minns att i Bukvica redan finns gergiska i ი, men de vet ej, därför i stället av unicode de brukar bild för "nedöppet o" ... ი är speciellt i fysik för att elektroner fortsätter att höppa över gapp, efter strömett stoppas rinna måt  elektromagnet anpassad ი ... 
+
+Just SAAMI Flaggan (förtsättningen kommer strax 🔜)
+
+Li.ße
+  
 
 
