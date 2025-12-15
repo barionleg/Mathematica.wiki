@@ -40,7 +40,7 @@ https://github.com/barionleg/Mathematica/blob/master/Gravity/PIRSA.1710067.Emerg
 
 In some sense, the Dirac gamma matrices can be identified with mutually orthogonal unit vectors ([ortogonal](https://en.wikipedia.org/wiki/Orthogonality)) of the Cartesian basis in 3+1 spacetime, with their anti[commutators AL'd'ŒBAR](https://en.wikipedia.org/wiki/Commutator) corresponding to scalar products of the orts (this approach is used, e.g., in the book "The Theory of Spinors" by Cartan, the discoverer of spinors). Then the non-vanishing commutators of gamma-matrices (say, in the form σμν=12[γμ,γν]) can be identified with the so called bivectors (2-dimensional planes in the spacetime spanned by two orts).
 
-В некотором смысле матрицы Дирака типа гамма можно отождествить с взаимно ортогональными единичными векторами ([ортогонал](https://ru.wikipedia.org/wiki/Ортогональность)) декартова базиса в пространстве-времени 3+1, причем их анти[коммутаторы АЛgŒ'Д'вAR ](https://ru.wikipedia.org/wiki/Коммутатор_(алгебра)) соответствуют [склярным произведениям](https://ru.wikipedia.org/wiki/Скалярное_произведение) ортов (этот подход используется, например, в книге Картана «Теория спиноров», первооткрывателя спиноров). Тогда ненулевые коммутаторы гамма-матриц (например, в формеσμ ν=12[γμ,γν]) можно отождествить с так называемыми бивекторами (двумерными плоскостями в пространстве-времени, образованными двумя орбитами).
+В некотором смысле матрицы Дирака типа гамма можно отождествить с взаимно ортогональными единичными векторами ([ортогонал](https://ru.wikipedia.org/wiki/Ортогональность)) декартова базиса в пространстве-времени 3+1, причем их анти[коммутаторы АЛgŒ'Д'вAR ](https://ru.wikipedia.org/wiki/Коммутатор_(алгебра)) соответствуют [склярным произведениям](https://ru.wikipedia.org/wiki/Скалярное_произведение) ортов ([ортогональными](https://ru.wikipedia.org/wiki/Ортогональность)) (этот подход используется, например, в книге Картана «Теория спиноров», первооткрывателя спиноров). Тогда ненулевые коммутаторы гамма-матриц (например, в формеσμ ν=12[γμ,γν]) можно отождествить с так называемыми бивекторами (двумерными плоскостями в пространстве-времени, образованными двумя орбитами).
 
 [mатрицы_Д'ирак'₾Åㅎ](https://ru.wikipedia.org/wiki/Матрицы_Дирака)
 
@@ -54,7 +54,12 @@ In some sense, the Dirac gamma matrices can be identified with mutually orthogon
 ⚠ OBS! Tensor could be ortogonal 
 
 [Ортогона́льность](https://ru.wikipedia.org/wiki/Ортогональность) (от греч. ὀρθογώνιος — прямоугольный) — свойство, обобщающее понятие перпендикулярности на произвольные линейные пространства с введённым [скалярным произведением:](https://ru.wikipedia.org/wiki/Скалярное_произведение) 
-если [скляр](https://ru.wikipedia.org/wiki/Скаляр)[но](https://en.wikipedia.org/wiki/H2O)[е](https://en.wikipedia.org/wiki/E_(mathematical_constant)) произведение двух элементов пространства равно нулю, то они называются ортогональными друг другу. Термин впервые использовался у Евклида.
+если [скляр см. ჼАРДОСС СКЛЯРОСS](https://ru.wikipedia.org/wiki/Скаляр)[но](https://en.wikipedia.org/wiki/H2O)[е](https://en.wikipedia.org/wiki/E_(mathematical_constant)) произведение двух элементов пространства равно нулю, то они называются ортогональными друг другу. Термин впервые использовался у Евклида.
+
+<img width="2560" height="837" alt="image" src="https://github.com/user-attachments/assets/248de3c0-922b-4ed1-a967-e492950c85db" />
+
+Числовая прямая, показано положение на ней чисел √2, e, и π
+
 
 [H²O](https://de.wikipedia.org/wiki/Wasser) [(disambiguation)
 ](https://en.wikipedia.org/wiki/H2O_(disambiguation))
