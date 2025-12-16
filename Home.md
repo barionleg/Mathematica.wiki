@@ -15,6 +15,13 @@ big bÄИg და ი რა ძე
 
 https://barionleg.github.io/Mathematica/ScatteringAmplitudeExamples.html
 
+lokalt:
+
+file:///L:/Clones_github/Mathematica/Mathematica-master/Mathematica-master/ScatteringAmplitudeExamples.html
+
+<img width="664" height="713" alt="image" src="https://github.com/user-attachments/assets/30110223-d91e-47d2-824e-d48dde724b3d" />
+
+
 
 https://barionleg.github.io/Mathematica/docs/index.html
 
